@@ -33,7 +33,7 @@
 
     <div class="max-w-6xl mx-auto flex justify-between items-center">
         <!-- Logo Area dengan Hover Effect Halus -->
-        <a href="#" class="group flex flex-col justify-center transition-transform duration-300 active:scale-98">
+        <a href="#" class="group flex flex-col justify-center transition-transform duration-300 active:scale-[0.98]">
             <span class="font-serif text-xl md:text-2xl font-bold tracking-tight text-[#9d224e] group-hover:opacity-90 transition-opacity">
                 hadiahin<span class="italic font-normal text-[#B8860B] font-signature text-2xl md:text-3xl ml-0.5 group-hover:text-[#D4AF37] transition-colors duration-300">.ajaaa</span><span class="text-[#D4AF37] font-sans">_</span>
             </span>
@@ -75,7 +75,7 @@
     <!-- ======================================================================= -->
     <!-- SISI KIRI: Slideshow Lebih Nyata di Atas, Memudar Blur Putih ke Bawah -->
     <!-- ======================================================================= -->
-    <div class="grid-span-1 md:col-span-6 flex flex-col justify-between md:justify-center px-5 py-5 md:p-12 lg:p-20 z-10 relative border-b md:border-b-0 md:border-r border-gray-100 overflow-hidden min-h-[50vh] md:min-h-full">
+    <div class="col-span-1 md:col-span-6 flex flex-col justify-between md:justify-center px-5 py-5 md:p-12 lg:p-20 z-10 relative border-b md:border-b-0 md:border-r border-gray-100 overflow-hidden min-h-[50vh] md:min-h-full">
         
         <!-- SLIDESHOW BACKGROUND: Dibuat lebih kelihatan (Opacity naik ke 0.15) -->
         <div class="absolute inset-0 bg-cover bg-center opacity-[0.15] animate-bg-slideshow pointer-events-none"></div>
@@ -128,7 +128,7 @@
     <!-- ======================================================================= -->
     <!-- SISI KANAN: Background Aksen Emas & Tumpukan Foto Mekar Lebar Organik -->
     <!-- ======================================================================= -->
-    <div class="grid-span-1 md:col-span-6 bg-gradient-to-br from-[#9d224e] via-[#801b3f] to-[#4a0a21] flex items-center justify-center relative min-h-[42vh] md:min-h-full overflow-hidden p-6">
+    <div class="col-span-1 md:col-span-6 bg-gradient-to-br from-[#9d224e] via-[#801b3f] to-[#4a0a21] flex items-center justify-center relative min-h-[42vh] md:min-h-full overflow-hidden p-6">
         
         <!-- POLA AKSEN FLEKSIBEL: Pola lingkaran cairan (Liquid shape) warna Gold & Pink Glow -->
         <div class="absolute w-72 h-72 rounded-full bg-[#D4AF37]/15 -top-12 -left-12 blur-3xl pointer-events-none"></div>
@@ -158,7 +158,7 @@
                     <img src="images/hero.webp" alt="Koleksi Utama" class="w-full h-full object-contain p-2 drop-shadow-md">
                     
                     <!-- Floating Badge Melengkung Indah -->
-                    <div class="absolute bottom-3 left-3 right-3 bg-white/95 backdrop-blur-sm px-3 py-2 rounded-2xl border border-white/60 flex justify-between items-center shadow-xs">
+                    <div class="absolute bottom-3 left-3 right-3 bg-white/95 backdrop-blur-sm px-3 py-2 rounded-2xl border border-white/60 flex justify-between items-center shadow-sm">
                         <p class="font-serif text-[10px] md:text-xs font-bold text-gray-800">hadiahin.ajaaa_</p>
                         <span class="text-[9px] md:text-[10px] text-[#9d224e] font-bold bg-[#FFF0F3] px-2 py-0.5 rounded-lg">★ Premium</span>
                     </div>
@@ -173,7 +173,7 @@
     
     <!-- Header Judul Section -->
     <div class="text-center space-y-1 max-w-xl mx-auto px-2">
-        <div class="inline-flex items-center gap-1 bg-white border border-[#9d224e]/10 px-2.5 py-0.5 rounded-full text-[9px] font-bold tracking-wider text-[#9d224e] uppercase shadow-xs">
+        <div class="inline-flex items-center gap-1 bg-white border border-[#9d224e]/10 px-2.5 py-0.5 rounded-full text-[9px] font-bold tracking-wider text-[#9d224e] uppercase shadow-sm">
             🌸 Our Collections
         </div>
         <h2 class="font-serif text-2xl md:text-4xl font-extrabold text-[#9d224e] tracking-tight">Katalog Koleksi</h2>
@@ -188,15 +188,15 @@
 
         <!-- Menu Tab Slider -->
         <div class="flex items-center gap-2 overflow-x-auto pb-3 mb-6 scrollbar-none snap-x snap-mandatory border-b border-[#9d224e]/5 px-2">
-            <label for="tab-bunga" class="snap-center whitespace-nowrap px-4 py-2 rounded-xl text-xs font-bold tracking-wide cursor-pointer transition-all duration-300 shadow-2xs border
+            <label for="tab-bunga" class="snap-center whitespace-nowrap px-4 py-2 rounded-xl text-xs font-bold tracking-wide cursor-pointer transition-all duration-300 shadow-sm border
                 peer-checked/bunga:bg-[#9d224e] peer-checked/bunga:text-white peer-checked/bunga:border-[#9d224e] peer-checked/bunga:shadow-md peer-checked/bunga:shadow-[#9d224e]/20 bg-white text-gray-500 border-gray-100 hover:bg-[#FFF0F3]">
                 🌸 Buket Bunga
             </label>
-            <label for="tab-uang" class="snap-center whitespace-nowrap px-4 py-2 rounded-xl text-xs font-bold tracking-wide cursor-pointer transition-all duration-300 shadow-2xs border
+            <label for="tab-uang" class="snap-center whitespace-nowrap px-4 py-2 rounded-xl text-xs font-bold tracking-wide cursor-pointer transition-all duration-300 shadow-sm border
                 peer-checked/uang:bg-[#9d224e] peer-checked/uang:text-white peer-checked/uang:border-[#9d224e] peer-checked/uang:shadow-md peer-checked/uang:shadow-[#9d224e]/20 bg-white text-gray-500 border-gray-100 hover:bg-[#FFF0F3]">
                 💵 Buket Uang
             </label>
-            <label for="tab-graduation" class="snap-center whitespace-nowrap px-4 py-2 rounded-xl text-xs font-bold tracking-wide cursor-pointer transition-all duration-300 shadow-2xs border
+            <label for="tab-graduation" class="snap-center whitespace-nowrap px-4 py-2 rounded-xl text-xs font-bold tracking-wide cursor-pointer transition-all duration-300 shadow-sm border
                 peer-checked/graduation:bg-[#9d224e] peer-checked/graduation:text-white peer-checked/graduation:border-[#9d224e] peer-checked/graduation:shadow-md peer-checked/graduation:shadow-[#9d224e]/20 bg-white text-gray-500 border-gray-100 hover:bg-[#FFF0F3]">
                 🎓 Graduation & Snack
             </label>
@@ -216,14 +216,14 @@
         <!-- KATEGORI 1: BUKET BUNGA -->
         <!-- ======================================================================= -->
         <div class="tab-content content-bunga grid grid-cols-3 md:grid-cols-6 gap-2 md:gap-4 px-1">
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                     <div class="absolute top-2 left-2 bg-amber-500 text-white font-extrabold text-[7px] md:text-[9px] px-1.5 py-0.5 rounded-md z-10 uppercase tracking-tight shadow-sm">🔥 Best</div>
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1561181286-d3fee7d55364?q=80&w=500&auto=format&fit=crop', 'Rose Luxury Glam')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?q=80&w=500&auto=format&fit=crop" alt="Rose Luxury Glam" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-[#FFF0F3] text-[#9d224e] px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Artificial</span>
+                        <span class="text-[7px] md:text-[9px] bg-[#FFF0F3] text-[#9d224e] px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Artificial</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Rose Luxury Glam</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 145.000</p>
                     </div>
@@ -234,13 +234,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1520763185298-1b434c919102?q=80&w=500&auto=format&fit=crop', 'Tulip Sweet Pastel')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?q=80&w=500&auto=format&fit=crop" alt="Tulip Sweet Pastel" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-[#FFF0F3] text-[#9d224e] px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Premium</span>
+                        <span class="text-[7px] md:text-[9px] bg-[#FFF0F3] text-[#9d224e] px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Premium</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Tulip Sweet Pastel</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 120.000</p>
                     </div>
@@ -251,13 +251,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1596436889106-be35e843f974?q=80&w=500&auto=format&fit=crop', 'White Lily Orchid')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1596436889106-be35e843f974?q=80&w=500&auto=format&fit=crop" alt="White Lily Orchid" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-[#FFF0F3] text-[#9d224e] px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Artificial</span>
+                        <span class="text-[7px] md:text-[9px] bg-[#FFF0F3] text-[#9d224e] px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Artificial</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">White Lily Orchid</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 165.000</p>
                     </div>
@@ -268,13 +268,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?q=80&w=500&auto=format&fit=crop', 'Soft Hydrangea')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?q=80&w=500&auto=format&fit=crop" alt="Soft Hydrangea" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-[#FFF0F3] text-[#9d224e] px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Premium</span>
+                        <span class="text-[7px] md:text-[9px] bg-[#FFF0F3] text-[#9d224e] px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Premium</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Soft Hydrangea</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 135.000</p>
                     </div>
@@ -285,13 +285,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1533616688419-b7a585564566?q=80&w=500&auto=format&fit=crop', 'Daisy Summer Bloom')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1533616688419-b7a585564566?q=80&w=500&auto=format&fit=crop" alt="Daisy Summer Bloom" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-[#FFF0F3] text-[#9d224e] px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Fresh Look</span>
+                        <span class="text-[7px] md:text-[9px] bg-[#FFF0F3] text-[#9d224e] px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Fresh Look</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Daisy Summer Bloom</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 95.000</p>
                     </div>
@@ -302,13 +302,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=500&auto=format&fit=crop', 'Red Peony Romance')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=500&auto=format&fit=crop" alt="Red Peony Romance" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-[#FFF0F3] text-[#9d224e] px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Luxury</span>
+                        <span class="text-[7px] md:text-[9px] bg-[#FFF0F3] text-[#9d224e] px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Luxury</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Red Peony Romance</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 180.000</p>
                     </div>
@@ -326,14 +326,14 @@
         <!-- KATEGORI 2: BUKET UANG -->
         <!-- ======================================================================= -->
         <div class="tab-content content-uang grid grid-cols-3 md:grid-cols-6 gap-2 md:gap-4 px-1">
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                     <div class="absolute top-2 left-2 bg-amber-500 text-white font-extrabold text-[7px] md:text-[9px] px-1.5 py-0.5 rounded-md z-10 uppercase tracking-tight shadow-sm">🔥 Best</div>
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?q=80&w=500&auto=format&fit=crop', 'Money Classic Red')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?q=80&w=500&auto=format&fit=crop" alt="Money Classic Red" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-amber-50 text-[#B8860B] px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Custom</span>
+                        <span class="text-[7px] md:text-[9px] bg-amber-50 text-[#B8860B] px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Custom</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Money Classic Red</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 250.000</p>
                     </div>
@@ -344,13 +344,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1559563458-527698bf5295?q=80&w=500&auto=format&fit=crop', 'Exclusive Pink 100k')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1559563458-527698bf5295?q=80&w=500&auto=format&fit=crop" alt="Exclusive Pink 100k" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-amber-50 text-[#B8860B] px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Exclusive</span>
+                        <span class="text-[7px] md:text-[9px] bg-amber-50 text-[#B8860B] px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Exclusive</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Exclusive Pink 100k</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 300.000</p>
                     </div>
@@ -361,13 +361,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1574634534894-89d7576c8259?q=80&w=500&auto=format&fit=crop', 'Blue Elegant 50k')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1574634534894-89d7576c8259?q=80&w=500&auto=format&fit=crop" alt="Blue Elegant 50k" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-amber-50 text-[#B8860B] px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Custom</span>
+                        <span class="text-[7px] md:text-[9px] bg-amber-50 text-[#B8860B] px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Custom</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Blue Elegant 50k</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 200.000</p>
                     </div>
@@ -378,13 +378,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1607344645866-009c320c5ab8?q=80&w=500&auto=format&fit=crop', 'Purple Soft 20k')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1607344645866-009c320c5ab8?q=80&w=500&auto=format&fit=crop" alt="Purple Soft 20k" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-amber-50 text-[#B8860B] px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Medium</span>
+                        <span class="text-[7px] md:text-[9px] bg-amber-50 text-[#B8860B] px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Medium</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Purple Soft 20k</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 150.000</p>
                     </div>
@@ -395,13 +395,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1512909006721-3d6018887383?q=80&w=500&auto=format&fit=crop', 'Silver Wealth Tower')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?q=80&w=500&auto=format&fit=crop" alt="Silver Wealth Tower" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-amber-50 text-[#B8860B] px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Big Size</span>
+                        <span class="text-[7px] md:text-[9px] bg-amber-50 text-[#B8860B] px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Big Size</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Silver Wealth Tower</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 450.000</p>
                     </div>
@@ -412,13 +412,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=500&auto=format&fit=crop', 'Gold Premium Wrap')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=500&auto=format&fit=crop" alt="Gold Premium Wrap" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-amber-50 text-[#B8860B] px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Exclusive</span>
+                        <span class="text-[7px] md:text-[9px] bg-amber-50 text-[#B8860B] px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Exclusive</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Gold Premium Wrap</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 350.000</p>
                     </div>
@@ -436,14 +436,14 @@
         <!-- KATEGORI 3: GRADUATION & SNACK -->
         <!-- ======================================================================= -->
         <div class="tab-content content-graduation grid grid-cols-3 md:grid-cols-6 gap-2 md:gap-4 px-1">
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                     <div class="absolute top-2 left-2 bg-amber-500 text-white font-extrabold text-[7px] md:text-[9px] px-1.5 py-0.5 rounded-md z-10 uppercase tracking-tight shadow-sm">🔥 Best</div>
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1541119638723-c51cbe2262aa?q=80&w=500&auto=format&fit=crop', 'Snack Celebration')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1541119638723-c51cbe2262aa?q=80&w=500&auto=format&fit=crop" alt="Snack Celebration" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-blue-50 text-blue-600 px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Graduation</span>
+                        <span class="text-[7px] md:text-[9px] bg-blue-50 text-blue-600 px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Graduation</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Snack Celebration</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 85.000</p>
                     </div>
@@ -454,13 +454,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1559251606-c623743a6d76?q=80&w=500&auto=format&fit=crop', 'Teddy Bear Pinky')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1559251606-c623743a6d76?q=80&w=500&auto=format&fit=crop" alt="Teddy Bear Pinky" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-blue-50 text-blue-600 px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Doll Paket</span>
+                        <span class="text-[7px] md:text-[9px] bg-blue-50 text-blue-600 px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Doll Paket</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Teddy Bear Pinky</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 110.000</p>
                     </div>
@@ -471,13 +471,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1544967082-d9d25d867d66?q=80&w=500&auto=format&fit=crop', 'Chocolate Full Luxury')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1544967082-d9d25d867d66?q=80&w=500&auto=format&fit=crop" alt="Chocolate Full Luxury" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-blue-50 text-blue-600 px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Full Snack</span>
+                        <span class="text-[7px] md:text-[9px] bg-blue-50 text-blue-600 px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Full Snack</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Chocolate Full Luxury</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 125.000</p>
                     </div>
@@ -488,13 +488,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1531243269054-5ebf6f3b0b6e?q=80&w=500&auto=format&fit=crop', 'Hotwheels Special Mix')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1531243269054-5ebf6f3b0b6e?q=80&w=500&auto=format&fit=crop" alt="Hotwheels Special Mix" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-blue-50 text-blue-600 px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Unique</span>
+                        <span class="text-[7px] md:text-[9px] bg-blue-50 text-blue-600 px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Unique</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Hotwheels Special Mix</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 140.000</p>
                     </div>
@@ -505,13 +505,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=500&auto=format&fit=crop', 'Coffee Break Sachet')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=500&auto=format&fit=crop" alt="Coffee Break Sachet" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-blue-50 text-blue-600 px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Custom</span>
+                        <span class="text-[7px] md:text-[9px] bg-blue-50 text-blue-600 px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Custom</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Coffee Break Sachet</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 75.000</p>
                     </div>
@@ -522,13 +522,13 @@
                     </button>
                 </div>
             </div>
-                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-xs hover:shadow-md transition-all duration-200">
+                        <div class="bg-white rounded-2xl p-1.5 md:p-3 border border-[#9d224e]/5 group flex flex-col justify-between relative shadow-sm hover:shadow-md transition-all duration-200">
                                 <div>
                     <div onclick="openLightbox('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=500&auto=format&fit=crop', 'Graduation Jumbo Pack')" class="overflow-hidden rounded-xl aspect-square bg-gray-50 relative cursor-zoom-in border border-gray-100">
                         <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=500&auto=format&fit=crop" alt="Graduation Jumbo Pack" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
                     </div>
                     <div class="mt-1.5 px-0.5 space-y-0.5">
-                        <span class="text-[7px] md:text-[9px] bg-blue-50 text-blue-600 px-1 py-0.2 rounded font-bold uppercase tracking-wider inline-block">Doll Paket</span>
+                        <span class="text-[7px] md:text-[9px] bg-blue-50 text-blue-600 px-1 py-0.5 rounded font-bold uppercase tracking-wider inline-block">Doll Paket</span>
                         <h4 class="font-bold text-[10px] md:text-sm text-gray-800 line-clamp-1 group-hover:text-[#9d224e] transition-colors">Graduation Jumbo Pack</h4>
                         <p class="font-extrabold text-[11px] md:text-sm text-[#9d224e]">Rp 195.000</p>
                     </div>
@@ -561,12 +561,12 @@
         img.src = imgSrc;
         txt.innerText = titleText;
         modal.classList.remove('hidden');
-        setTimeout(() => { modal.classList.add('opacity-100'); }, 10);
+        setTimeout(() => { modal.classList.remove('opacity-0'); modal.classList.add('opacity-100'); }, 10);
     }
-     Zor
     function closeLightbox() {
         const modal = document.getElementById('lightboxModal');
         modal.classList.remove('opacity-100');
+        modal.classList.add('opacity-0');
         setTimeout(() => { modal.classList.add('hidden'); }, 300);
     }
 
@@ -681,9 +681,9 @@
     </div>
 
     <!-- Area Pesan (Simulasi Room Chat) -->
-    <div class="p-4 bg-[#f0f2f5] space-y-3 max-h-[260px] overflow-y-auto pattern-wa">
+    <div class="p-4 bg-[#f0f2f5] space-y-3 max-h-[260px] overflow-y-auto">
         <!-- Bubble Chat Masuk -->
-        <div class="bg-white p-3 rounded-xl rounded-tl-none shadow-xs max-w-[85%]">
+        <div class="bg-white p-3 rounded-xl rounded-tl-none shadow-sm max-w-[85%]">
             <p class="text-xs text-gray-700 leading-relaxed">
                 Halo kak! ✨ Selamat datang di <b>hadiahin.ajaaa_</b>. Ada yang bisa Lia bantu? Silakan pilih template chat di bawah atau tulis custom request ya! 🥰
             </p>

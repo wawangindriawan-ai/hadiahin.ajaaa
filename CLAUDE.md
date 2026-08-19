@@ -124,23 +124,36 @@ lightbox. Preserve the `hidden` → transform/opacity two-step if you touch it.
 - **JavaScript** is plain global functions wired with inline `onclick` handlers.
   There are no modules, no listeners registered in JS, and no framework. Match that
   style; don't introduce a build tool or dependency to make a small change.
-- Tailwind is loaded from the **v3 Play CDN**. A few classes in the file are v4-only
-  or invalid and silently do nothing (`shadow-xs`, `shadow-2xs`, `scale-98`,
-  `py-0.2`, `pattern-wa`). Don't copy them into new markup; if you fix them, verify
-  the visual result rather than assuming intent.
+- Tailwind is loaded from the **v3 Play CDN**, so only v3 class names work. v4-only
+  names (`shadow-xs`, `shadow-2xs`) and invented ones (`scale-98`, `py-0.2`,
+  `grid-span-1`, `pattern-wa`) do not error — they are silently dropped, which is why
+  a batch of them survived unnoticed until they were cleaned up. When a utility seems
+  to have no effect, check it against the v3 docs before assuming a layout problem.
+  For values outside the v3 scale, use an arbitrary value such as `scale-[0.98]`.
 
 ## Known issues
 
-- There is a stray `Zor` token in the lightbox `<script>` (just after `openLightbox`,
-  around `index.html:566`). Function declarations are hoisted, so the page still
-  works, but it throws an uncaught `ReferenceError` in the console on every load.
-  Deleting that line is a safe fix.
-- `openLightbox` adds `opacity-100` to a modal that keeps its `opacity-0` class;
-  the result depends on Tailwind's class ordering. Removing `opacity-0` alongside
-  adding `opacity-100` is the sturdier form.
 - The catalog's product data is duplicated across the markup rather than driven by
   data, so a price change means editing two spots in one card. If a change touches
   many products at once, prefer a careful scripted edit over hand-editing 18 cards.
+- All 18 catalog photos are Unsplash placeholders, not real shop products.
+- `images/hero2.webp` and `images/produk2.webp` are not referenced anywhere.
+
+## Verifying a change locally
+
+The Tailwind Play CDN compiles classes in the browser, so a typo'd utility is
+invisible until you look. To check the CSS a change actually produces, build the
+page's classes with a local Tailwind v3 and inspect the output:
+
+```bash
+npm i -D tailwindcss@3
+npx tailwindcss -i input.css -o out.css      # content: ['index.html']
+grep -c '\.your-class' out.css              # 0 hits = the class generates nothing
+```
+
+For behavior (tabs, lightbox, WhatsApp links), serve the folder and drive it in a
+browser; watch for `pageerror` events, since a broken handler here fails silently
+rather than visibly.
 
 ## Git workflow
 
